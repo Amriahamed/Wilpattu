@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camping - Wilpattu National Park</title>
+    <link rel="icon" href="img/geranimo-f0oe9P9Yixs-unsplash.jpg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <img src="img/128434681_385728596213231_8292355667262689767_n.jpg" alt="Wilpattu Logo" class="logo">
+            <h1 class="header-title">WELCOME TO WILPATTU NATIONAL PARK</h1>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="Home.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About Us</a>
+            <a href="Trails.html" class="nav-link">Trails</a>
+            <a href="Camping.html" class="nav-link active">Camping</a>
+            <a href="Wildlife.html" class="nav-link">Wildlife</a>
+            <a href="Activities.html" class="nav-link">Activities</a>
+            <a href="Gallery.html" class="nav-link">Gallery</a>
+            <a href="Visitorinformation.html" class="nav-link">Visitor Information</a>
+            <a href="faq.html" class="nav-link">FAQ</a>
+            <a href="map.html" class="nav-link">Map</a>
+            <a href="Contactus.html" class="nav-link">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Camp Among the Roaming Wildlife</h1>
+                <p>Experience the wilderness under the stars in Sri Lanka's largest national park</p>
+            </div>
+        </section>
+
+        <!-- Camping Information -->
+        <section class="card fade-in">
+            <h2>Outdoor Camping Experience</h2>
+            <p style="font-size: 1.2rem; line-height: 1.8;">The national park offers limited outdoor camping sites for the more adventurous who like to have a challenging experience by spending the night in a tent besides a tank or a river. You must bring your own camping gear and cooking utensils.</p>
+            <p style="font-size: 1.2rem; line-height: 1.8; margin-top: 20px; color: var(--accent-yellow);"><strong>Bungalows and campsites need to be booked in advance with the Department of Wildlife Conservation.</strong></p>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- Booking Form -->
+        <section class="card fade-in">
+            <h2>Book Your Camping Experience</h2>
+            <p style="text-align: center; margin-bottom: 30px; font-size: 1.2rem; color: var(--accent-yellow);">Fill out the form below to reserve your camping spot</p>
+            
+            <form class="contact-form" style="max-width: 800px; margin: 0 auto;">
+                <div class="form-group">
+                    <label for="quantity">Number of Campers *</label>
+                    <input type="number" id="quantity" name="quantity" min="1" max="20" required>
+                </div>
+                <div class="form-group">
+                    <label for="camp-name">Full Name *</label>
+                    <input type="text" id="camp-name" name="camp-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="camp-address">Address *</label>
+                    <textarea id="camp-address" name="camp-address" rows="3" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="camp-email">Email Address *</label>
+                    <input type="email" id="camp-email" name="camp-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="camp-phone">Mobile Number *</label>
+                    <input type="tel" id="camp-phone" name="camp-phone" maxlength="10" pattern="[0-9]{10}" required>
+                </div>
+                <div class="form-group">
+                    <label for="camp-date">Preferred Date *</label>
+                    <input type="date" id="camp-date" name="camp-date" required>
+                </div>
+                <div style="display: flex; gap: 20px; justify-content: center; margin-top: 30px;">
+                    <button type="submit" class="btn">Submit Booking</button>
+                    <button type="reset" class="btn" style="background: linear-gradient(135deg, #666, #999);">Reset Form</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Camping Gallery -->
+        <section class="card fade-in">
+            <h2>Camping Gallery</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="camp/pexels-ali-kazal-10771722.jpg" alt="Camping">
+                </div>
+                <div class="gallery-item">
+                    <img src="camp/pexels-ivan-samkov-9629973.jpg" alt="Camping">
+                </div>
+                <div class="gallery-item">
+                    <img src="camp/pexels-kalamár-istván-norbert-981344.jpg" alt="Camping">
+                </div>
+                <div class="gallery-item">
+                    <img src="camp/pexels-kelly-2898221.jpg" alt="Camping">
+                </div>
+                <div class="gallery-item">
+                    <img src="camp/pexels-natalie-dmay-12470606.jpg" alt="Camping">
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Scrolling Text -->
+    <div class="scrolling-text">
+        <h2>⛺ EXPERIENCE NATURE UNDER THE STARS ⛺</h2>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>©2024 DWC All Rights Reserved. Developed by Amry...</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
